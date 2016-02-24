@@ -9,9 +9,9 @@ Initial setup
 On <tt>righthere</tt>, do as <tt>root</tt>:
 
 <blockquote>
-<tt>ip tuntap add tap0 mode tap user vpn group vpn</tt>
-<tt>ip link set tap0 up</tt>
-<tt>ip addr add 192.168.33.1/30 dev tap0</tt>
+<tt>ip tuntap add tap0 mode tap user vpn group vpn</tt><br/>
+<tt>ip link set tap0 up</tt><br/>
+<tt>ip addr add 192.168.33.1/30 dev tap0</tt><br/>
 </blockquote>
 
 Do the same at <tt>overthere</tt>, changing the IP address to 192.168.33.2 in the last line above.
@@ -22,6 +22,6 @@ Starting the VPN
 On <tt>righthere<;tt>, run this as the <tt>vpn</tt> user:
 
 <blockquote>
-<tt>mkdir /tmp/vpnfifo</tt>
-<tt>unbundle tapio tap0 < vpnfifo | ssh vpn@overthere "unbundle tapio tap0" > vpnfifo</tt>
+<tt>mkdir /tmp/vpnfifo</tt><br/>
+<tt>unbundle tapio tap0 < vpnfifo | ssh vpn@overthere "unbundle tapio tap0" > vpnfifo</tt><br/>
 </blockquote>
