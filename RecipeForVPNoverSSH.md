@@ -14,7 +14,7 @@ On <tt>righthere</tt>, do as <tt>root</tt>:
 <tt>ip addr add 192.168.33.1/30 dev tap0</tt><br/>
 </blockquote>
 
-Do the same at <tt>overthere</tt>, changing the IP address to 192.168.33.2 in the last line above.
+Do the same at `overthere`, changing the IP address to 192.168.33.2 in the last line above.
 
 Starting the VPN
 ----------------
