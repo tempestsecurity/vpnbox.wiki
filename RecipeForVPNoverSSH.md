@@ -23,5 +23,5 @@ On <tt>righthere</tt>, run this as the <tt>vpn</tt> user:
 
 <blockquote>
 <tt>mkdir /tmp/vpnfifo</tt><br/>
-<tt>unbundle tapio tap0 < vpnfifo \| ssh vpn@overthere "unbundle tapio tap0" > vpnfifo</tt><br/>
+<tt>unbundle tapio tap0 &lt; vpnfifo | ssh vpn@overthere "unbundle tapio tap0" &gt; vpnfifo</tt><br/>
 </blockquote>
