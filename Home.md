@@ -8,3 +8,8 @@ vpnbox is a suite of programs to create secure minimalistic VPNs (virtual privat
    * secretbox: secure packet-level symmeric encryption for production use;
    * compressbox: fast packet-level compression/decompression;
    * unbundle: converts streams to packets and vice-versa to make packet-level services;
+
+Recipes
+-------
+
+   * [[A VPN over SSH|RecipeForVPNoverSSH]]
