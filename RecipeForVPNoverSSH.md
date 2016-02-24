@@ -19,7 +19,7 @@ Do the same at <tt>overthere</tt>, changing the IP address to 192.168.33.2 in th
 Starting the VPN
 ----------------
 
-On <tt>righthere<;tt>, run this as the <tt>vpn</tt> user:
+On <tt>righthere</tt>, run this as the <tt>vpn</tt> user:
 
 <blockquote>
 <tt>mkdir /tmp/vpnfifo</tt><br/>
