@@ -19,9 +19,8 @@ If it receives a <tt>SIGPIPE</tt>, it also sends a <tt>SIGPIPE</tt> to its paren
 Limitations
 -----------
 
-Packets coming from or to the tap device or the standard input/output must be at most 4,096 bytes in length. Any more than that will be truncated.
-
-Packets must be at least 20 bytes long.
+   * Packets must be at least 20 bytes and at most 4,096 bytes long. Smaller packets are ignored and larger packets are truncated.
+   * `tapio` neither adds nor expects any framing. It expects to be able to read a full packet in a single `read(3)` operation. So, in order to use it with other `vpnbox` utilities such as `secretbox`, you will need packet-style pipes which are only available on Linux 3.4 or above.
 
 Options
 -------
@@ -29,6 +28,11 @@ Options
    * <tt>-i secs</tt>: generate keepalive packets (20 zero bytes) every this many seconds. 
    * <tt>-k num</tt>: exits if it does not receive num consecutive keepalive packets. Useful when running under transports that do not have explicit termination such as UDP.
    * <tt>-v</tt>: verbose.
+
+Notes
+-----
+
+   * `tapio` does not use dynamic memory allcation, nor allocates any new memory on the stack after entering its main loop. Also, it does not open any new file descriptors after opening the tap interface.
 
 See also
 --------
