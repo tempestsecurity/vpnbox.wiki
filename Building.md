@@ -10,13 +10,9 @@ vpnbox requires Linux 3.4 or higher. You will need a C compiler and the make uti
 
 Download the vpnbox package then do this as any unprivileged user:
 
-   mkdir vpnbox
-   cd vpnbox
-   unzip -d. ../vpnbox-0.1.zip
-   make
-
-
-
-
+    mkdir vpnbox
+    cd vpnbox
+    unzip -d. ../vpnbox-0.1.zip
+    make
     
 
