@@ -23,6 +23,13 @@ When encrypting, <tt>secretbox</tt> reads packets from the standard input and ou
 
 When decrypting, <tt>secretbox</tt> reads packets from the standard input and uses the first eight bytes of the nonce as a 64-bit sequence number for the anti-replay detector. If the packet is deemed a replay, it is ignored. Otherwise, it's authenticator is checked, so forgeries are also ignored. The packet's sequential number is then marked as valid and the decrypted packet is written to the standard output.
 
+Options
+-------
+
+   * <tt>-K <i>file</i></tt>: Specify a file containing one or more encryption keys in hex. 
+   * <tt>-k <i>hex</i></tt>: Specify the key to be used for encryption.
+   * <tt>-w num</tt>: Set the anti-replay window to num, 256 packets by default.
+
 Diagnostics
 -----------
 
@@ -54,13 +61,6 @@ The anti-replay algorithm will incorrectly consider one single packet in every 2
 
 The security of the system depends crucially on your system's random number generator being unpredictable to adversaries, never twice generating the same sequence and that they must be uniformly distributed. Note that most operating system's random number generator use interrupt timings as source of input, which may be surprisingly deterministic and/or reproducible in certain kinds of hardware, particularly in idle or recently rebooted systems. Also be aware that the "snapshot" and "resume" features of virtual machines and hypervisors typically also emcompass the entropy pools and may make the random number generators repeat themselves.
   
-Options
--------
-
-   * <tt>-K <i>file</i></tt>: Specify a file containing one or more encryption keys in hex. 
-   * <tt>-k <i>hex</i></tt>: Specify the key to be used for encryption.
-   * <tt>-w num</tt>: Set the anti-replay window to num, 256 packets by default.
-
 See also
 --------
 
