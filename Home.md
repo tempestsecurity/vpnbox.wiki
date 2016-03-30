@@ -16,5 +16,5 @@ Recipes
 
    * [[Minimal (insecure) VPN with tapio|MinimalVpnWithTapio]]
    * [[Compressing (inscure) VPN with tapio and compressbox|CompressingVpnWithTapio]]
-   * [[Secure compressing VPN with tapio, compressbox and secretbox|CompressingSecureVpnWithTapio]]
+   * [[Secure compressing VPN with tapio, compressbox and secretbox|SecureCompressingVpnWithTapio]]
    * [[A VPN over SSH|RecipeForVPNoverSSH]]
