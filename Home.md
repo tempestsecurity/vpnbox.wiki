@@ -7,7 +7,7 @@ vpnbox cleanly separates transport, encryption, compression, encapsulation and o
 
    * [[tapio|TheTapioProgram]]: the main building block for VPNs, copies packets from tun/tap interfaces to the standard input/output; 
    * [[xorbox|TheXorboxProgram]]: insecure packet-level symmetric encryption for basic cryptanalysis demonstrations;
-   * [[secretbox|TheSecretboxProgram]]|: secure packet-level symmetric encryption for production use;
+   * [[secretbox|TheSecretboxProgram]]: secure packet-level symmetric encryption for production use;
    * [[compressbox|TheCompressboxProgram]]: fast packet-level compression/decompression;
    * [[unbundle|TheUnbundleProgram]]: converts streams to packets and vice-versa to make packet-level services;
 
