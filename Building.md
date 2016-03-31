@@ -13,7 +13,7 @@ The recipe below downloads and compiles the programs:
     wget -O vpnbox.zip https://github.com/tempestsecurity/vpnbox/archive/master.zip
     mkdir vpnbox
     cd vpnbox
-    unzip -d. ../vpnboz.zip
+    unzip -d. ../vpnbox.zip
     make
 
 To install, do as root:
@@ -22,7 +22,12 @@ To install, do as root:
 
 # Additional Requisites
 
-You will need at least one of the UCSPI transport utilities as well. For UDP-based VPNs, we recommend:
+You will need a (https://cr.yp.to/proto/ucspi.txt)[UCSPI]-compliant transport utility.
+
+For UDP-based VPNs, we recommend:
 
  * https://github.com/tempestsecurity/tsi-ucspi-udp
 
+For TCP-based VPNs, you can use DJB's original ucspi-tcp as well:
+
+ * https://cr.yp.to/ucspi-tcp.html
