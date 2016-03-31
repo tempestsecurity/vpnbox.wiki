@@ -22,7 +22,7 @@ To install, do as root:
 
 # Additional Requisites
 
-You will need a (https://cr.yp.to/proto/ucspi.txt)[UCSPI]-compliant transport utility.
+You will need a [UCSPI](https://cr.yp.to/proto/ucspi.txt)-compliant transport utility.
 
 For UDP-based VPNs, we recommend:
 
