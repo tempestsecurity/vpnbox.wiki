@@ -8,11 +8,21 @@ vpnbox requires Linux 3.4 or higher. You will need a C compiler and the make uti
 
 ## Installation
 
-Download the vpnbox package then do this as any unprivileged user:
+The recipe below downloads and compiles the programs:
 
+    wget -O vpnbox.zip https://github.com/tempestsecurity/vpnbox/archive/master.zip
     mkdir vpnbox
     cd vpnbox
-    unzip -d. ../vpnbox-0.1.zip
+    unzip -d. ../vpnboz.zip
     make
-    
+
+To install, do as root:
+
+    mv *box tapio unbundle /usr/bin
+
+# Requisites
+
+You will need at least one of the UCSPI transport utilities as well. For UDP-based VPNs, we recommend:t
+
+ * https://github.com/tempestsecurity/tsi-ucspi-udp
 
