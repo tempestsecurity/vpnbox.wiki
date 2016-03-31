@@ -31,3 +31,9 @@ For UDP-based VPNs, we recommend:
 For TCP-based VPNs, you can use [DJB](https://en.wikipedia.org/wiki/Daniel_J._Bernstein)'s original ucspi-tcp as well:
 
  * https://cr.yp.to/ucspi-tcp.html
+
+If you want a larger, complex and possibly much buggier encryption system, you can also use one of the several ucspi-ssl implementations around, such as:
+
+ * http://www.fehcom.de/ipnet/ucspi-ssl.html
+
+We don't recommend that, though. We recommend you stick with the provided [secretbox|TheSecretboxProgram] encryption utility.
