@@ -28,6 +28,6 @@ For UDP-based VPNs, we recommend:
 
  * https://github.com/tempestsecurity/tsi-ucspi-udp
 
-For TCP-based VPNs, you can use DJB's original ucspi-tcp as well:
+For TCP-based VPNs, you can use [DJB](https://en.wikipedia.org/wiki/Daniel_J._Bernstein)'s original ucspi-tcp as well:
 
  * https://cr.yp.to/ucspi-tcp.html
