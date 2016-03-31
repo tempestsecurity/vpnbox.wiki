@@ -14,6 +14,7 @@ vpnbox cleanly separates transport, encryption, compression, encapsulation and o
 Recipes
 -------
 
+   * [[How to Instal vpnbox|Building]]
    * [[Minimal (insecure) VPN with tapio|MinimalVpnWithTapio]]
    * [[Compressing (inscure) VPN with tapio and compressbox|CompressingVpnWithTapio]]
    * [[Secure compressing VPN with tapio, compressbox and secretbox|SecureCompressingVpnWithTapio]]
