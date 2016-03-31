@@ -32,7 +32,7 @@ For TCP-based VPNs, you can use [DJB](https://en.wikipedia.org/wiki/Daniel_J._Be
 
  * https://cr.yp.to/ucspi-tcp.html
 
-If you want a larger, complex and possibly much buggier encryption system, you can also use one of the several ucspi-ssl implementations around, such as:
+If you want a larger, complex and much buggier encryption system, you can also use one of the several ucspi-ssl implementations around, such as:
 
  * http://www.fehcom.de/ipnet/ucspi-ssl.html
 
