@@ -20,9 +20,9 @@ To install, do as root:
 
     mv *box tapio unbundle /usr/bin
 
-# Requisites
+# Additional Requisites
 
-You will need at least one of the UCSPI transport utilities as well. For UDP-based VPNs, we recommend:t
+You will need at least one of the UCSPI transport utilities as well. For UDP-based VPNs, we recommend:
 
  * https://github.com/tempestsecurity/tsi-ucspi-udp
 
