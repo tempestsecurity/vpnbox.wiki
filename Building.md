@@ -36,4 +36,4 @@ If you want a larger, complex and possibly much buggier encryption system, you c
 
  * http://www.fehcom.de/ipnet/ucspi-ssl.html
 
-We don't recommend that, though. We recommend you stick with the provided [secretbox|TheSecretboxProgram] encryption utility.
+We don't recommend that, though. We recommend you stick with the provided [[secretbox|TheSecretboxProgram]] encryption utility.
