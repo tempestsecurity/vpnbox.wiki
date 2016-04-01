@@ -1,7 +1,7 @@
 vpnbox
 ======
 
-vpnbox is a suite of programs to create secure minimalistic point-to-point VPNs (virtual private networks) in conjunction with other transport-providing programs, such as ucspi-tcp, ucpsi-udp, ucspi-ssl, SSH, etc.
+vpnbox is a suite of programs to create secure minimalistic point-to-point VPNs (virtual private networks) in conjunction with other transport-providing programs, such as ucspi-tcp, ucspi-udp, ucspi-ssl, SSH, etc.
 
 vpnbox cleanly separates transport, encryption, compression, encapsulation and other functionalities in separate mutually-distrusting small programs communicating via pipes.
 
