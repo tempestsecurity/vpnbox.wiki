@@ -23,6 +23,13 @@ When encrypting, <tt>secretbox</tt> reads packets from the standard input and ou
 
 When decrypting, <tt>secretbox</tt> reads packets from the standard input and uses the first eight bytes of the nonce as a 64-bit sequence number for the anti-replay detector. If the packet is deemed a replay, it is ignored. Otherwise, it's authenticator is checked, so forgeries are also ignored. The packet's sequential number is then marked as valid and the decrypted packet is written to the standard output.
 
+Options
+-------
+
+   * <tt>-K <i>file</i></tt>: Specify a file containing one or more encryption keys in hex. 
+   * <tt>-k <i>hex</i></tt>: Specify the key to be used for encryption.
+   * <tt>-w num</tt>: Set the anti-replay window to num, 256 packets by default.
+
 Diagnostics
 -----------
 

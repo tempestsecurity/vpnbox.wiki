@@ -1,6 +1,8 @@
 Recipe for a VPN over SSH
 =========================
 
+Recent OpenSSH versions already allow the creationg of VPNs using tap devices through its <tt>-w</tt> option. However, it interesting to see how vpnbox's modular approach lends itself to being usable with other transport programs/utilities.
+
 Suppose we have two machines called <tt>righthere</tt> and <tt>overthere</tt>. Both machines are supposed to have a non-privledged user called <tt>vpn</tt>. We also assume righthere's vpn user can log on to overthere over SSH, either using passwords, public keys, or any other method supported by your SSH apps. Moreover, the <tt>unbundle</tt> and <tt>tapio</tt> programs are assumed to have been previously compiled and installed on both machines, accessible in their search PATHs.
 
 Initial setup
