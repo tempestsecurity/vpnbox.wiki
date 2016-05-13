@@ -57,13 +57,14 @@ The security of the system depends crucially on your system's random number gene
 Options
 -------
 
-   * <tt>-K <i>file</i></tt>: Specify a file containing one or more encryption keys in hex. 
+   * <tt>-K <i>file</i></tt>: Specify a file containing one or more encryption keys in hex. Must be owner-readable only (i.e., it file mode should be 0400)
    * <tt>-k <i>hex</i></tt>: Specify the key to be used for encryption.
    * <tt>-w num</tt>: Set the anti-replay window to num, 256 packets by default.
 
 See also
 --------
 
-   * A minimal VPN with tapio and ucspi.
-   * A compressing VPN with tapio, compressbox and ucspi.
-   * A secure VPN with tapio, secretbox and ucspi.
+   * [[A minimal VPN with tapio and ucspi|MinimalVpnWithTapio]].
+   * [[A compressing VPN with tapio, compressbox and ucspi|CompressingVpnWithTapio]].
+   * [[A secure VPN with tapio, secretbox and ucspi|SecureVpnWithTapio]].
+   * [[A secure, compressing VPN with tapio, compressbox, secretbox and ucspi|SecureCompressingVpnWithTapio]]
